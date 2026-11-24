@@ -1,6 +1,6 @@
 {
   "manifest_version": 1,
-  "generated_at": "2026-11-17T22:24:57Z",
+  "generated_at": "2026-11-24T23:28:47Z",
   "record_schema_version": 1,
   "latest_year": 2026,
   "tables": [
@@ -64,14 +64,14 @@
   "fuel_prices": [
     {
       "year": 2026,
-      "url": "https://raw.githubusercontent.com/nilac8991/mileage-calculator-data/9283a0a5479b262d8748978f6392cf00d5a760ad/fuel-prices/fuel-prices-weekly-2026.json",
-      "sha256": "07d53120a53eff603a022a402320b487c19293672b18587c1fca3e6382c8bb67",
-      "bytes": 4966,
-      "rows": 46,
+      "url": "https://raw.githubusercontent.com/nilac8991/mileage-calculator-data/a11d3fff4be481460683b46e6e962feac21e4a05/fuel-prices/fuel-prices-weekly-2026.json",
+      "sha256": "3b5f666fd68c04489e2c5d4fa2c2d9ed291901d43e4a3699c1cfde4c9920e2a4",
+      "bytes": 5067,
+      "rows": 47,
       "first": "2026-01-05",
-      "last": "2026-11-16",
-      "revision": 7,
-      "updated": "2026-11-17"
+      "last": "2026-11-23",
+      "revision": 8,
+      "updated": "2026-11-24"
     },
     {
       "year": 2025,
